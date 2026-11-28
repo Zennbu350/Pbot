@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "practicebot",
+  "version": "${version}",
+  "name": "PracticeBot",
+  "description": "A Minecraft practice bot mod.",
+  "authors": ["PracticeBot"],
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "dev.practicebot.PracticeBot"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
